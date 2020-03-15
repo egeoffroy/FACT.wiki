@@ -7,7 +7,7 @@
 `cd Fine-mapping_Pipeline/db2fastenloc/`
 
 #### Step 3: Run the Program 
-**Note**: Please make sure that your genotype files are in the format pop_(*)_snp.txt in which pop is the population id. The snp annotation files should similarly be in the format pop_(*)_annot.txt. 
+**Note**: Please make sure that your genotype files are in the format pop_(\*)_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop_(\*)_annot.txt. 
 
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
 

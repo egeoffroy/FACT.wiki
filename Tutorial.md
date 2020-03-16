@@ -10,6 +10,9 @@
 **Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
 
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
+```
+nohup python3 main.py --geno genotype_folder --pheno /home/egeoffroy/YRI_data/YRI_expression_ens.txt --genemap genemap_file --pop population_id--out_dat_dir sbams_folder_name --gwas_n number_of_gwas_to_test --gwas_SS GWAS_SS_file --LD LD_annotation_file --gwas_out_prefixes GWAS_Prefix &
+```
 
 
 If you need to convert the genome build of your GWAS Summary Statistics to hg38, use the flag --liftover and specify what the current build is.

@@ -6,12 +6,15 @@ Welcome to the Fine-mapping_Pipeline wiki!
 March 10
 * Elyse: Work on updating GitHub and add to initial presentation slides. Read through current code. Install DAP-G. Add installation steps to README. 
 * Katie: Add to initial presentation slides. Read through current code and enloc paper. Install TORUS and FASTENLOC. Add installation steps to README on GitHub. 
+
 March 17
 * Elyse: Find Yoruba dataset. Add 01-03 scripts to main.py. Run with Yoruba dataset. Identify parameters needed for future scripts. 
 * Katie: Identify more user specific parameters. Create log file to print output from main.py. Work on presentation. 
+
 March 24
 * Elyse: Add 04-07 scripts to main.py. Run with Yoruba dataset. Add to README.md
 * Katie: Prepare Github for Repo Check. Add steps to main.py and log information. 
+
 March 31
 * Elyse: Add 07-09 scripts to main.py. Run with Yoruba dataset. Create subscript to run just the summary statistics part of the pipeline.
 * Katie: Add steps to main.py. Make files that identify significant hits with RCP > 0.5. 

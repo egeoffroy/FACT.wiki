@@ -18,6 +18,3 @@ For the example data:
 ```
 nohup python3 main.py --geno /data/egeoffroy/YRI_data/ --pheno /data/egeoffroy/YRI_data/YRI_HapMap_Epi_GEX_data_sidno.txt --genemap /data/egeoffroy/YRI_data/gencode.v18.annotation.parsed.txt --pop YRI --out_dat_dir YRI_all1Mb_sbams --gwas_n 1 --gwas_SS /data/egeoffroy/31217584-GCST008039-EFO_0004309-build37.f.tsv.gz --LD /data/egeoffroy/AFR_fourier_ls-all.bed --gwas_out_prefixes YRI_Wojcik_WBC &
 ```
-If you need to convert the genome build of your GWAS Summary Statistics to hg38, use the flag --liftover and specify what the current build is.
-
-` ... --liftover hg37 `

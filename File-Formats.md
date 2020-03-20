@@ -17,7 +17,7 @@ chr1  120   140
 ```
 
 ### Gene annotation file
-A file containing chromosome number, gene_id, gene_name, start location, end location, and gene type, 
+A file containing chromosome number, gene_id, gene_name, start location, end location, and gene type.
 
 ```
 chr     gene_id                 gene_name   start   end     gene_type

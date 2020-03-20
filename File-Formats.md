@@ -42,10 +42,16 @@ chromosome      base_pair_location      other_allele    effect_allele   effect_a
 
 
 * Note: Column names vary across studies. Script 07a finds the chromosome, beta, standard error, base position, other allele, and effect allele columns to calculate the z-score; however, it only finds columns that match either : 
+
 Chromosome column -- chr, chrom, or chromosome
+
 Base Position column -- bp, base_position, pos, or base_pair_location
+
 Beta column -- beta, Beta, or effect_size
+
 Standard Error column -- SE or standard_error
+
 Effect allele column -- allele1 or effect_allele
+
 Other allele column -- allele2 or other_allele
 

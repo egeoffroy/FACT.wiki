@@ -19,6 +19,19 @@ March 31
 * Elyse: Add 07-09 scripts to main.py. Run with Yoruba dataset. Create subscript to run just the summary statistics part of the pipeline.
 * Katie: Add steps to main.py. Make files that identify significant hits with RCP > 0.5. 
 
- 
+April 7
+* Elyse: Write Abstract, Results, and References for Application Note. Test code. Run test data against COLOC for comparison.
+* Katie: Write Introduction and Implementation sections for Application Note. Test code.
+
+
+April 14
+* Elyse: Prepare Final Presentation
+* Katie: Prepare Final Presentation
+
+
+April 21
+* Elyse: Practice Presentation. Finish editing report.
+* Katie: Practice Presentation. Finish editing report.
+
 
  

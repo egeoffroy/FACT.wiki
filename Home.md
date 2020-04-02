@@ -3,8 +3,14 @@ Welcome to the Fine-mapping_Pipeline wiki!
 To create a pipeline to automate DAP-G and FASTENLOC to fine-map and colocalize TWAS results.
 
 ## Project Workflow 
+### eQTL Steps
 ![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part1.png)
  
+
+### GWAS Steps
+![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part2.png)
+
+
 ## Project Timeline
 ## Week
 

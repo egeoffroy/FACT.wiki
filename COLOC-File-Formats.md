@@ -26,10 +26,15 @@ To generate this type of file, please refer to [here](http://zzz.bwh.harvard.edu
 
 This file has five columns: 
     * CHR       Chromosome
+
     * SNP       SNP identifier
+
     * A1        Allele 1 code (minor allele)
+
     * A2        Allele 2 code (major allele)
+
     * MAF       Minor allele frequency
+
     * NCHROBS   Non-missing allele count
 
 ### PrediXcan/S-PrediXcan Significant Genes File

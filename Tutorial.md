@@ -9,7 +9,7 @@
 
 #### Step 4: Run the program with the following parameters:
 ```
-python3 pipeline.py --coloc --gwas_SS --pop --pheno_id --frq [--meqtl] [--filter_by]
+python3 finemap.py --coloc --gwas_SS --pop --pheno_id --frq [--meqtl] [--filter_by]
 
 ```
 
@@ -26,7 +26,7 @@ ________________________________________________________________________________
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
 
 ```
-python3 pipeline.py --fastenloc --geno genotype_folder --pheno meqtl_file --genemap genemap_file --pop population_id --gwas_SS GWAS_SS_file --LD LD_annotation_file --gwas_out_prefixes GWAS_Prefix 
+python3 finemap.py --fastenloc --geno genotype_folder --pheno meqtl_file --genemap genemap_file --pop population_id --gwas_SS GWAS_SS_file --LD LD_annotation_file --gwas_out_prefixes GWAS_Prefix 
 ```
 _________________________________________________________________________________________________________________________
 

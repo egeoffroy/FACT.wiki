@@ -1,7 +1,32 @@
-## Steps to Run Pipeline
-
-#### Step 1: Clone the Repository to your directory.
+## Step 1: Clone the Repository to your directory.
 `git clone https://github.com/egeoffroy/Fine-mapping_Pipeline.git`
+
+## Steps to Run COLOC Pipeline
+### Step 2: Change your working directory to this folder. 
+`cd Fine-mapping_Pipeline/`
+
+### Step 3: Identify which files you are using for your input and generate .frq file need be.
+
+### Step 4: Run the program with the following parameters:
+```
+python3 pipeline.py --coloc --gwas_SS --pop --pheno_id --frq [--meqtl] [--filter_by]
+
+```
+## Steps to Run FASTENLOC Pipeline Method 1
+
+#### Step 2: Change your working directory to this folder.
+`cd Fine-mapping_Pipeline/`
+
+#### Step 3: Run the Program 
+**Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
+
+If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
+
+```
+python3 pipeline.py --geno genotype_folder --pheno meqtl_file --genemap genemap_file --pop population_id --gwas_SS GWAS_SS_file --LD LD_annotation_file --gwas_out_prefixes GWAS_Prefix 
+```
+
+## Steps to Run FASTENLOC Pipeline Method 2
 
 #### Step 2: Change your working directory to this folder.
 `cd Fine-mapping_Pipeline/db2fastenloc/`

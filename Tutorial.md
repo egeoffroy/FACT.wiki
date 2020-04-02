@@ -10,6 +10,7 @@
 **Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
 
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
+
 ```
 nohup python3 main.py --geno genotype_folder --pheno meqtl_file --genemap genemap_file --pop population_id --gwas_SS GWAS_SS_file --LD LD_annotation_file --gwas_out_prefixes GWAS_Prefix &
 ```

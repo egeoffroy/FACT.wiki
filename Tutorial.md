@@ -46,5 +46,5 @@ nohup python3 main.py --geno genotype_folder --pheno meqtl_file --genemap genema
 
 For the example data:
 ```
-nohup python3 main.py --geno /data/egeoffroy/YRI_data/ --pheno /data/egeoffroy/YRI_data/YRI_HapMap_Epi_GEX_data_sidno.txt --genemap /data/egeoffroy/YRI_data/gencode.v18.annotation.parsed.txt --pop YRI --gwas_SS /data/egeoffroy/31217584-GCST008039-EFO_0004309-build37.f.tsv.gz --LD /data/egeoffroy/AFR_fourier_ls-all.bed --gwas_out_prefixes YRI_Wojcik_WBC &
+nohup python3 main.py --geno /data/egeoffroy/YRI_data/ --pheno /data/egeoffroy/YRI_data/YRI_HapMap_Epi_GEX_data_sidno.txt --genemap /data/egeoffroy/YRI_data/gencode.v18.annotation.parsed.txt --pop YRI --gwas_SS /data/egeoffroy/31217584-GCST008053-EFO_0004339-build37.f.tsv.gz --LD /data/egeoffroy/AFR_fourier_ls-all.bed --gwas_out_prefixes YRI_Wojcik_WBC &
 ```

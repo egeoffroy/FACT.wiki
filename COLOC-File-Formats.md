@@ -14,11 +14,10 @@ For the COLOC pipeline, the GWAS SS file must be one of the harmonised files new
 
 ### Gene Expression Prediction Model Matrix eQTL data
 
+
 ```
-PROBE_ID   individual1 individual2 individual3
-gene1       expression  expression  expression
-gene2       expression  expression  expression
-gene3       expression  expression  expression
+snps gene   statistic  pvalue     FDR     beta
+Rs1   gene1  16        0.0009  2.4e-20  0.2
 ``` 
 
 ### .frq PLINK file

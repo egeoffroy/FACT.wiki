@@ -28,7 +28,7 @@ chr     gene_id                 gene_name   start   end     gene_type
 ```
 
 ### GWAS Summary Statistics file
-A GWAS Summary Statistics file from the [GWAS Catalog](https://www.ebi.ac.uk/gwas/) with the same genome build as the matrix eQTL file. If the GWAS file is not in the same build, it must be lifted over into the correct genome build. 
+A GWAS Summary Statistics file from the [GWAS Catalog](https://www.ebi.ac.uk/gwas/) with the same genome build as the matrix eQTL file. If the GWAS file is not in the same build, it must be lifted over into the correct genome build. This file must be in the GWAS Catalog harmonised format.
 
 A sample of a GWAS Summary Statistics file:
 
@@ -40,18 +40,4 @@ chromosome      base_pair_location      other_allele    effect_allele   effect_a
 ```
 
 
-
-* Note: Column names vary across studies. Script 07a finds the chromosome, beta, standard error, base position, other allele, and effect allele columns to calculate the z-score; however, it only finds columns that match either : 
-
-Chromosome column -- chr, chrom, or chromosome
-
-Base Position column -- bp, base_position, pos, or base_pair_location
-
-Beta column -- beta, Beta, or effect_size
-
-Standard Error column -- SE or standard_error
-
-Effect allele column -- allele1 or effect_allele
-
-Other allele column -- allele2 or other_allele
 

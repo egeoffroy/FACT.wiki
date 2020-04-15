@@ -50,8 +50,4 @@ nohup python3 main.py --geno genotype_folder --meqtl meqtl_file --genemap genema
 ```
 
 
-For test subset of example data:
-```
-nohup python3 main.py --geno /data/kdelany/FM_test/ --meqtl /data/kdelany/FM_test/YRI_HapMap_Epi_GEX_data_sidno.txt --genemap /data/kdelany/FM_test/gencode.v18.annotation.parsed.txt --pop YRI --gwas_SS /data/kdelany/31217584-GCST008053-EFO_0004339-build37.f.tsv.gz --LD_block /data/kdelany/FM_test/AFR_fourier_ls-all.bed --gwas_out_prefixes YRI_Wojcik_Height --chr
-21 22 &
-```
+

@@ -9,7 +9,7 @@
 
 #### Step 4: Run the program with the following parameters:
 ```
-python3 finemap.py --coloc --gwas_SS --pop --pheno_id --frq [--meqtl] [--filter_by]
+python3 finemap.py --coloc --gwas_SS --pop --pop_size --pheno_id --frq [--meqtl] [--filter_by]
 
 ```
 

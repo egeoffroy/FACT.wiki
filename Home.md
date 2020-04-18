@@ -1,13 +1,17 @@
-Welcome to the Fine-mapping_Pipeline wiki!
+Welcome to the FACT+ wiki!
 ## Goal 👍 
-To create a pipeline to automate DAP-G and FASTENLOC to fine-map and colocalize TWAS results.
+To create a pipeline to automate COLOC and FASTENLOC to fine-map and colocalize TWAS results.
 
 ## Original Project Workflow 
-### eQTL Steps
+### COLOC Steps
+![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/coloc.png)
+
+
+### FASTENLOC eQTL Steps
 ![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part1.png)
  
 
-### GWAS Steps
+### FASTENLOC GWAS Steps
 ![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part2.png)
 
 

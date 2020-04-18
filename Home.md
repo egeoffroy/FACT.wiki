@@ -4,15 +4,15 @@ To create a pipeline to automate COLOC and FASTENLOC to fine-map and colocalize 
 
 ## Original Project Workflow 
 ### COLOC Steps
-![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/coloc.png)
+![](https://github.com/egeoffroy/FACT/blob/master/coloc.png)
 
 
 ### FASTENLOC eQTL Steps
-![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part1.png)
+![](https://github.com/egeoffroy/FACT/blob/master/workflow_part1.png)
  
 
 ### FASTENLOC GWAS Steps
-![](https://github.com/egeoffroy/Fine-mapping_Pipeline/blob/master/workflow_part2.png)
+![](https://github.com/egeoffroy/FACT/blob/master/workflow_part2.png)
 
 
 ## Project Timeline

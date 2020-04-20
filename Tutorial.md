@@ -1,9 +1,9 @@
 ## Step 1: Clone the Repository to your directory.
-`git clone https://github.com/egeoffroy/Fine-mapping_Pipeline.git`
+`git clone https://github.com/egeoffroy/FACT.git`
 
 ## Steps to Run COLOC Pipeline
 #### Step 2: Change your working directory to this folder. 
-`cd Fine-mapping_Pipeline/`
+`cd FACT/`
 
 #### Step 3: Identify which files you are using for your input and generate .frq file need be.
 
@@ -18,7 +18,7 @@ ________________________________________________________________________________
 ## Steps to Run FASTENLOC Pipeline Method 1
 
 #### Step 2: Change your working directory to this folder.
-`cd Fine-mapping_Pipeline/`
+`cd FACT/`
 
 #### Step 3: Run the Program 
 **Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
@@ -30,10 +30,18 @@ python3 finemap.py --fastenloc --geno genotype_folder --meqtl meqtl_file --genem
 ```
 _________________________________________________________________________________________________________________________
 
+
+## Steps to Run FASTENLOC Pipeline When You Already Have An Annotation File
+```
+cd FACT/
+python3 finemap.py --fastenloc_SS --pop population_id --pheno_id phenotype_id --gwas_SS gwas_summary_statistics_file --LD LD_annotation_file
+```
+This analysis takes approximately ___ minutes
+
 ## Steps to Run FASTENLOC Pipeline Method 2
 
 #### Step 2: Change your working directory to this folder.
-`cd Fine-mapping_Pipeline/db2fastenloc/`
+`cd FACT/db2fastenloc/`
 
 #### Step 3: Run the Program 
 **Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 

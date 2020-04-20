@@ -1,6 +1,6 @@
 ## Steps to Run FASTENLOC with Sample Data
 
-Download the appropriate files from (here)[https://drive.google.com/file/d/1BwvR-Su6vGLfWKZbIGK2D8NSTyyPjd21/view?usp=sharing].
+Download the appropriate files from [here](https://drive.google.com/file/d/1BwvR-Su6vGLfWKZbIGK2D8NSTyyPjd21/view?usp=sharing).
 ```
 cd ./FACT
 mv sample_data/YRI_all1Mb_fastenloc.eqtl.annotation.vcf.gz ./db2fastenloc/

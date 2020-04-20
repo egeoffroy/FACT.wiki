@@ -36,7 +36,7 @@ ________________________________________________________________________________
 cd FACT/
 python3 finemap.py --fastenloc_SS --pop population_id --pheno_id phenotype_id --gwas_SS gwas_summary_statistics_file --LD LD_annotation_file
 ```
-This analysis takes approximately ___ minutes
+This analysis takes approximately 4 minutes.
 
 ## Steps to Run FASTENLOC Pipeline Method 2
 

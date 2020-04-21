@@ -36,7 +36,7 @@ ________________________________________________________________________________
 cd FACT/
 python3 finemap.py --fastenloc_SS --pop population_id --pheno_id phenotype_id --gwas_SS gwas_summary_statistics_file --LD LD_annotation_file
 ```
-This analysis takes approximately 4 minutes.
+This analysis takes approximately 4 minutes for two chromosomes.
 *Note*: It is necessary that the FASTENLOC annotation file is located in the db2fastenloc folder and that it is in the format {pop}_all1Mb_fastenloc.eqtl.annotation.vcf.gz.
 _________________________________________________________________________________________________________________________
 

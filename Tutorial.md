@@ -21,7 +21,7 @@ ________________________________________________________________________________
 `cd FACT/`
 
 #### Step 3: Run the Program 
-**Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
+**Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. Also note that this tool works best when only using two chromosomes at a time to prevent Segmentation Faults and the software aborting.
 
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
 
@@ -46,7 +46,7 @@ ________________________________________________________________________________
 `cd FACT/db2fastenloc/`
 
 #### Step 3: Run the Program 
-**Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. 
+**Note**: Please make sure that your genotype files are in the format pop\_(\*)\_snp.txt in which (\*) is the chromosome number pop is the population id. The snp annotation files should similarly be in the format pop\_(\*)\_annot.txt. Also note that this tool works best when only using two chromosomes at a time to prevent Segmentation Faults and the software aborting.
 
 If you are working with gene expression prediction model eQTL files and GWAS Summary Statistics:
 

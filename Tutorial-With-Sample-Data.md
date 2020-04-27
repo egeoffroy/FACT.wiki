@@ -11,3 +11,11 @@ python3 finemap.py --fastenloc_SS --pop YRI --LD AFR_fourier_ls-all.bed --pheno_
 This analysis takes approximately 4 minutes and 49 seconds. 
 
 Note: It is necessary that the FASTENLOC annotation file is moved to the db2fastenloc folder.
+
+## Steps to Run COLOC with Sample Data
+
+```
+cd ./FACT
+python3 finemap.py --coloc --pop YRI --pop_size 107 --meqtl meqtl_YRI_input.txt --gwas_SS 31217584-GCST008053-EFO_0004339-build37.f.tsv.gz  --pheno_id Wojcik_Height --frq YRI_plink.frq
+
+```

@@ -28,7 +28,7 @@ chr     gene_id                 gene_name   start   end     gene_type
 ```
 
 ### GWAS Summary Statistics file
-A GWAS Summary Statistics file from the [GWAS Catalog](https://www.ebi.ac.uk/gwas/) with the same genome build as the matrix eQTL file. If the GWAS file is not in the same build, it must be lifted over into the correct genome build. 
+A GWAS Summary Statistics file from the [GWAS Catalog](https://www.ebi.ac.uk/gwas/) with the same genome build as the matrix eQTL file.  If the GWAS file is not in the same build, it must be lifted over into the correct genome build. 
 A sample of a GWAS Summary Statistics file:
 
 ```
@@ -37,6 +37,7 @@ chromosome      base_pair_location      other_allele    effect_allele   effect_a
 1       10616   CCGCCGTTGCAAAGGCGCGCCG  C       0.9946522       29328   3.51153 4.731806        0.4580194       0.604   rs376342519     NA      NA      NA
 
 ```
+The GWAS Summary Statistics must also be gzipped.
 
 Script 07a identifies the columns needed for making properly formatting the GWAS Summary Statistics and assigning them into LD blocks. This script requires that the columns have any of the following names:
 

@@ -28,6 +28,9 @@ CHROM	POS	ID	REF	ALT
 ### 06_all1MbSNPs_make_fastenloc_anot.sh
 Makes eQTL annotation file needed for fastenloc
 
+### 07a_sumstats_names.R
+R script to identify the necessary column names of beta, chr, se, bp, effect_allele, and other allele for 07.
+
 ### 07_prep_sumstats_1000G_LDblocks.py
 Using summary stats from GWAS catalog (must by hg19/b37 for MESA db's), retrieves Z-scores for intersection SNPs with eQTL annotation file and generates SNP Locus Z-score file for torus
 (use LD locus blocks from an appropriate population)

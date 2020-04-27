@@ -4,7 +4,7 @@ Download the appropriate files from [here](https://drive.google.com/file/d/1BwvR
 ```
 cd ./FACT
 mv sample_data/YRI_all1Mb_fastenloc.eqtl.annotation.vcf.gz ./db2fastenloc/
-python3 finemap.py --fastenloc_SS --pop YRI --LD AFR_fourier_ls-all.bed --pheno_id Wojcik_Height --gwas_SS 31217584-GCST008053-EFO_0004339-build37.f.tsv.gz
+python3 finemap.py --fastenloc_SS --pop YRI --LD /your/path/AFR_fourier_ls-all.bed --pheno_id Wojcik_Height --gwas_SS /your/path/31217584-GCST008053-EFO_0004339-build37.f.tsv.gz
 
 ```
 

@@ -8,7 +8,7 @@ python3 finemap.py --fastenloc_SS --pop YRI --LD AFR_fourier_ls-all.bed --pheno_
 
 ```
 
-This analysis takes approximately 4 minutes and 49 seconds. 
+This analysis takes approximately 4 minutes and 49 seconds. This YRI FASTENLOC eQTL annotation file was made using only chromosomes 21 and 22.
 
 Note: It is necessary that the FASTENLOC annotation file is moved to the db2fastenloc folder.
 
